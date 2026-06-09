@@ -1,0 +1,5 @@
+compile command :
+g++ main.cpp flightlessBird.cpp -o birdTest
+
+run command:
+./birdTest
